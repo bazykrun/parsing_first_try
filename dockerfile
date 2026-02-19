@@ -1,5 +1,9 @@
-FROM python:3.14
-COPY . .
+FROM python:3.11
+
 WORKDIR /parsing
-CMD 
-RUN
+
+COPY . .
+
+RUN pip install -r requirements.txt
+
+CMD ["python", "main.py"]
